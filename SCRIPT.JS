@@ -1,7 +1,8 @@
+
 function cadastrarPessoa() {
 
-    const nome = document.querySelector('#nome').value;
-    const email = document.querySelector('#email').value;
+    const nome = document.querySelector('#nome').value.trim();
+    const email = document.querySelector('#email').value.trim();
     const senha = document.querySelector('#senha').value;
 
     if (nome === '' || email === '' || senha === '') {
@@ -37,12 +38,12 @@ function mostrarCadastros() {
 
     dadosCadastrados.forEach((dado, index) => {
 
-        lista.insertAdjacentHTML('beforeend',
-            `<li>
+        lista.insertAdjacentHTML('beforeend', `
+            <li>
                 ${dado.nome} - ${dado.email}
                 <button type="button" onclick="excluirDado(${index})">Excluir</button>
-            </li>`
-        );
+            </li>
+        `);
 
     });
 
