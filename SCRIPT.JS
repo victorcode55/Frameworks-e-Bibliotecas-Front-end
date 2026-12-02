@@ -1,4 +1,3 @@
-
 function cadastro() {
 
     const nome = document.getElementById("nome").value.trim();
