@@ -4,7 +4,7 @@ function cadastro() {
     const nome = document.getElementById("nome").value.trim();
     const email = document.getElementById("email").value.trim();
     const senha = document.getElementById("senha").value;
-
+    const confirmar = document.getElementById("confirmarSenha").value;
 
     if (nome === "" || email === "" || senha === "" || confirmar === "") {
         alert("Preencha todos os campos");
@@ -34,11 +34,11 @@ function cadastro() {
 
         alert("Cadastro realizado com sucesso!");
 
-        // limpezinha 
+        // Limpezinha
         document.getElementById("nome").value = "";
         document.getElementById("email").value = "";
         document.getElementById("senha").value = "";
-        
+        document.getElementById("confirmarSenha").value = "";
 
     } catch (error) {
         alert("Não foi possível realizar o cadastro");
