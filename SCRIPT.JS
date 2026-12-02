@@ -35,10 +35,12 @@ function cadastro() {
         alert("Cadastro realizado com sucesso!");
 
         // Limpezinha
-        document.getElementById("nome").value = "";
-        document.getElementById("email").value = "";
-        document.getElementById("senha").value = "";
-        document.getElementById("confirmarSenha").value = "";
+        
+      let dado = document.querySelectorAll("input");
+
+       dado.forEach(campo => {
+      campo.value = "";
+     });
 
     } catch (error) {
         alert("Não foi possível realizar o cadastro");
